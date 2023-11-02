@@ -6,4 +6,4 @@
 
 [Integreren 📥](https://github.com/joelle78/choices-choices-the-tech-stack/wiki/4.-Integreren-%F0%9F%93%A5)
 
-[Testen 🧩](https://github.com/joelle78/your-tribe-for-life-profile-card/wiki/)
+[Testen 🧩](https://github.com/joelle78/choices-choices-the-tech-stack/wiki/5.-Testen-%F0%9F%A7%A9)
