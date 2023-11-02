@@ -40,10 +40,27 @@ Wat Angular aantrekkelijk maakt voor developer is:
 
 - Ondersteuning voor Progressive Web Apps (PWAs): Angular ondersteunt de ontwikkeling van Progressive Web Apps, waarmee webtoepassingen kunnen worden geïnstalleerd en offline kunnen worden gebruikt.
 
-
-
 Strapi:<br>
 Strapi is een "headless" content management systeem (CMS) in de vorm van een softwaretoepassing. Met Strapi kunnen gebruikers content beheren, zoals tekst, afbeeldingen en andere gegevens, zonder dat ze zich zorgen hoeven te maken over hoe die content wordt weergegeven op een website of app. Het "headless" aspect betekent dat Strapi zich niet bezighoudt met de presentatie van de content, wat flexibiliteit biedt voor ontwikkelaars om de content op verschillende manieren weer te geven, zoals op websites, mobiele apps of andere platforms.
+
+Wat Strapi aantrekkelijk maakt voor een ontwikkelaar is:
+- Flexibiliteit en aanpasbaarheid: Strapi biedt ontwikkelaars de vrijheid om aangepaste contenttypes te maken en te beheren. Hierdoor kunnen ontwikkelaars contentstructuren definiëren die perfect passen bij de behoeften van hun projecten, in plaats van te werken met vooraf gedefinieerde structuren.
+
+- Headless architectuur: Strapi is een headless CMS, wat betekent dat het de frontend en backend van een applicatie scheidt. Dit maakt het gemakkelijk om content te leveren via verschillende kanalen, zoals websites, mobiele apps en andere platforms, en stelt ontwikkelaars in staat om de frontend-technologie van hun keuze te gebruiken.
+
+- API-first benadering: Strapi is opgebouwd rond een API-first benadering, wat betekent dat content beschikbaar is via RESTful API's en GraphQL. Hierdoor kunnen ontwikkelaars de content eenvoudig ophalen en aanpassen, en integreren met verschillende technologieën en apparaten.
+
+- Eenvoudige installatie en configuratie: Strapi kan snel worden geïnstalleerd en geconfigureerd, en het wordt geleverd met een intuïtieve gebruikersinterface waarmee ontwikkelaars contenttypes, velden en relaties kunnen beheren zonder veel programmeerwerk.
+
+- Community en plugins: Strapi heeft een actieve community die bijdraagt aan de ontwikkeling van plugins en extensies. Hierdoor kunnen ontwikkelaars functionaliteit toevoegen aan hun projecten zonder helemaal opnieuw te hoeven bouwen.
+
+- Schaalbaarheid: Strapi is schaalbaar en kan worden gebruikt voor kleine persoonlijke projecten, maar ook voor grootschalige bedrijfstoepassingen. Het is geschikt voor uiteenlopende projecten.
+
+- Beveiliging: Strapi biedt beveiligingsfuncties, waaronder toegangscontrolelijsten (ACL's), gebruikersautorisatie en authenticatie, en de mogelijkheid om beveiligingsbeleid aan te passen aan specifieke projectbehoeften.
+
+- Real-time updates: Strapi ondersteunt real-time updates via WebSockets, waardoor ontwikkelaars real-time functionaliteit kunnen toevoegen aan hun applicaties, zoals chat of live updates.
+
+- Contentversies en herstel: Strapi biedt contentversies en herstelopties, waarmee ontwikkelaars eenvoudig eerdere versies van content kunnen herstellen en bijhouden wie wijzigingen heeft aangebracht.
 
 
 
