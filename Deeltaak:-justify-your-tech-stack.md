@@ -10,7 +10,7 @@ Lighthouse test:<br>
 <img width="514" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/9aa93075-49a0-4d8e-9be7-df6815cc141c">
 <img width="832" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/74b7d804-2c02-4419-981e-1d580ef3f480">
 
-## Developer experience
+## 2. Developer experience
 De techstack waar ik voor gekozen heb is:
 
 Framework: Angular.<br>
@@ -62,5 +62,6 @@ Wat Strapi aantrekkelijk maakt voor een ontwikkelaar is:
 
 - Contentversies en herstel: Strapi biedt contentversies en herstelopties, waarmee ontwikkelaars eenvoudig eerdere versies van content kunnen herstellen en bijhouden wie wijzigingen heeft aangebracht.
 
-
+## 3. Content management experience
+Voor de opdrachtgever PlantSwap moet een CMS omgeving makkelijk aanpasbaar zijn. Ze hebben namelijk niet altijd een stagiair die dit kan onderhouden. Dus voor iemand van Buurtcampus Oost moet het ook te begrijpen zijn. Strapi is een makkelijke omgeving als de gehele website structuur al staat, en er alleen maar content gewijzigd hoeft te worden en niet toegevoegd. Dus voor het toevoegen van content zal de opdrachtgever de developer wel altijd nog nodig hebben. Wat ook fijn is aan Strapi is dat ze een grote Community hebben en ondersteuning. Strapi heeft een groeiende gemeenschap van gebruikers en ontwikkelaars die beschikbaar zijn voor ondersteuning en het delen van best practices.
 
