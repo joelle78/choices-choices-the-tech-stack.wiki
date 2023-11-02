@@ -9,3 +9,41 @@ De gebruikers van mijn website zijn: de opdrachtgever Mariska, medewerkers van B
 Lighthouse test:<br>
 <img width="514" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/9aa93075-49a0-4d8e-9be7-df6815cc141c">
 <img width="832" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/74b7d804-2c02-4419-981e-1d580ef3f480">
+
+## Developer experience
+De techstack waar ik voor gekozen heb is:
+
+Framework: Angular.<br>
+Headless CMS: Strapi.
+
+Angular:<br>
+Angular is een populair open-source webapplicatieframework dat voornamelijk wordt onderhouden door Google en een gemeenschap van individuele ontwikkelaars en bedrijven. Het wordt vaak gebruikt voor het bouwen van dynamische, single-page webtoepassingen en is geschreven in TypeScript. Angular is ontworpen om het gemakkelijker te maken om complexe webtoepassingen te ontwikkelen door een gestructureerd raamwerk te bieden voor het maken van modulaire en onderhoudsvriendelijke code.
+
+Wat Angular aantrekkelijk maakt voor developer is:
+- Structuur en modulariteit: Angular bevordert de ontwikkeling van goed gestructureerde en modulaire code. Het maakt gebruik van componenten en modules om de codebase te organiseren, wat de herbruikbaarheid en onderhoudbaarheid van de code verbetert.
+
+- TypeScript: Angular is geschreven in TypeScript, een superset van JavaScript die statische typen ondersteunt. Dit helpt ontwikkelaars bij het detecteren van fouten tijdens het ontwikkelproces en het verbetert de leesbaarheid en onderhoudbaarheid van de code.
+
+- Sterke gemeenschapsondersteuning: Angular heeft een actieve gemeenschap van ontwikkelaars en biedt uitgebreide documentatie, tutorials en hulpmiddelen. Dit maakt het gemakkelijker voor ontwikkelaars om problemen op te lossen en kennis op te doen.
+
+- Krachtige databinding: Angular biedt tweerichtingsdatabinding, wat betekent dat wijzigingen in de gebruikersinterface automatisch worden gesynchroniseerd met de gegevens en vice versa. Dit vereenvoudigt het beheer van gegevens en interactie met de gebruikersinterface.
+
+- Herbruikbaarheid: Met Angular kunnen ontwikkelaars aangepaste componenten en modules maken die gemakkelijk kunnen worden hergebruikt in verschillende delen van een toepassing of in verschillende toepassingen. Dit bespaart tijd en moeite.
+
+- Cross-platform ontwikkeling: Met Angular kunnen ontwikkelaars webtoepassingen ontwikkelen die op verschillende platforms kunnen draaien, waaronder desktop, mobiel en het web.
+
+- Krachtige tools: Angular wordt geleverd met een reeks krachtige tools, zoals de Angular CLI, die ontwikkelaars helpen bij het genereren van code, het uitvoeren van tests en het optimaliseren van toepassingen voor productie.
+
+- Beveiliging: Angular heeft ingebouwde beveiligingsfuncties, zoals Cross-Site Scripting (XSS) en Cross-Site Request Forgery (CSRF) bescherming, die ontwikkelaars helpen bij het bouwen van veilige toepassingen.
+
+- Schaalbaarheid: Angular is geschikt voor het ontwikkelen van zowel kleine als grote toepassingen. Het biedt tools en best practices voor schaalbare ontwikkeling.
+
+- Ondersteuning voor Progressive Web Apps (PWAs): Angular ondersteunt de ontwikkeling van Progressive Web Apps, waarmee webtoepassingen kunnen worden geïnstalleerd en offline kunnen worden gebruikt.
+
+
+
+Strapi:<br>
+Strapi is een "headless" content management systeem (CMS) in de vorm van een softwaretoepassing. Met Strapi kunnen gebruikers content beheren, zoals tekst, afbeeldingen en andere gegevens, zonder dat ze zich zorgen hoeven te maken over hoe die content wordt weergegeven op een website of app. Het "headless" aspect betekent dat Strapi zich niet bezighoudt met de presentatie van de content, wat flexibiliteit biedt voor ontwikkelaars om de content op verschillende manieren weer te geven, zoals op websites, mobiele apps of andere platforms.
+
+
+
