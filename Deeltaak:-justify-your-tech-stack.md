@@ -26,26 +26,9 @@ Ook kan er via Angular makkelijk componenten worden aangemaakt die op de gehele 
 Daarnaast is Angular ook geschikt voor kleine en grote toepassingen. Dit is voordelig voor PlantSwap omdat de opdrachtgever er over na zit te denken om PlantSwap uit te breiden naar andere OBA's.
 
 ## Strapi:<br>
-Strapi is een "headless" content management systeem (CMS) in de vorm van een softwaretoepassing. Met Strapi kunnen gebruikers content beheren, zoals tekst, afbeeldingen en andere gegevens, zonder dat ze zich zorgen hoeven te maken over hoe die content wordt weergegeven op een website of app. Het "headless" aspect betekent dat Strapi zich niet bezighoudt met de presentatie van de content, wat flexibiliteit biedt voor ontwikkelaars om de content op verschillende manieren weer te geven, zoals op websites, mobiele apps of andere platforms.
+Strapi is een open-source headless contentmanagementsysteem (CMS) waarmee ontwikkelaars flexibele API's kunnen bouwen en beheren voor websites en applicaties. Het stelt gebruikers in staat om content te creëren, te organiseren en te publiceren via een gemakkelijke interface en biedt veel aanpasbare mogelijkheden voor het beheren van digitale inhoud. Hierbij kan je denken aan teksten, afbeeldingen en andere gegevens.
 
-Wat Strapi aantrekkelijk maakt voor een ontwikkelaar is:
-- Flexibiliteit en aanpasbaarheid: Strapi biedt ontwikkelaars de vrijheid om aangepaste contenttypes te maken en te beheren. Hierdoor kunnen ontwikkelaars contentstructuren definiëren die perfect passen bij de behoeften van hun projecten, in plaats van te werken met vooraf gedefinieerde structuren.
-
-- Headless architectuur: Strapi is een headless CMS, wat betekent dat het de frontend en backend van een applicatie scheidt. Dit maakt het gemakkelijk om content te leveren via verschillende kanalen, zoals websites, mobiele apps en andere platforms, en stelt ontwikkelaars in staat om de frontend-technologie van hun keuze te gebruiken.
-
-- API-first benadering: Strapi is opgebouwd rond een API-first benadering, wat betekent dat content beschikbaar is via RESTful API's en GraphQL. Hierdoor kunnen ontwikkelaars de content eenvoudig ophalen en aanpassen, en integreren met verschillende technologieën en apparaten.
-
-- Eenvoudige installatie en configuratie: Strapi kan snel worden geïnstalleerd en geconfigureerd, en het wordt geleverd met een intuïtieve gebruikersinterface waarmee ontwikkelaars contenttypes, velden en relaties kunnen beheren zonder veel programmeerwerk.
-
-- Community en plugins: Strapi heeft een actieve community die bijdraagt aan de ontwikkeling van plugins en extensies. Hierdoor kunnen ontwikkelaars functionaliteit toevoegen aan hun projecten zonder helemaal opnieuw te hoeven bouwen.
-
-- Schaalbaarheid: Strapi is schaalbaar en kan worden gebruikt voor kleine persoonlijke projecten, maar ook voor grootschalige bedrijfstoepassingen. Het is geschikt voor uiteenlopende projecten.
-
-- Beveiliging: Strapi biedt beveiligingsfuncties, waaronder toegangscontrolelijsten (ACL's), gebruikersautorisatie en authenticatie, en de mogelijkheid om beveiligingsbeleid aan te passen aan specifieke projectbehoeften.
-
-- Real-time updates: Strapi ondersteunt real-time updates via WebSockets, waardoor ontwikkelaars real-time functionaliteit kunnen toevoegen aan hun applicaties, zoals chat of live updates.
-
-- Contentversies en herstel: Strapi biedt contentversies en herstelopties, waarmee ontwikkelaars eenvoudig eerdere versies van content kunnen herstellen en bijhouden wie wijzigingen heeft aangebracht.
+Naar onderzoek te hebben gedaan naar Strapi was een van de voordelen dat content eenvoudig opgehaald kon worden en aangepast uit de API. Het aanpassen ervaarde ik inderdaad als gemakkelijk. Alleen de content ophalen ging bij mij iets lastiger. Text fields heb ik wel kunnen renderen uit mijn API alleen lukte dit niet met de images van de stekjes. Strapi heeft ook een grote community dus er is veel over te vinden op het internet zoals tutorials en documentaties. Dit heeft mij tot het heden nog niet geholpen om dit probleem op te lossen. Een ander voordeel van Strapi is dat je aangepaste contenttypes kan maker. Dit kon ik dan makkelijk toepassen op mijn eigen project. Ook is Strapi geschikt voor kleine en grote projecten, net zoals Angular. Dus dit is ook voordelig voor PlantSwap als zij nog verder willen uitbreiden.
 
 ## 3. Content management experience
 Voor de opdrachtgever PlantSwap moet een CMS omgeving makkelijk aanpasbaar zijn. Ze hebben namelijk niet altijd een stagiair die dit kan onderhouden. Dus voor iemand van Buurtcampus Oost moet het ook te begrijpen zijn. Strapi is een makkelijke omgeving als de gehele website structuur al staat, en er alleen maar content gewijzigd hoeft te worden en niet toegevoegd. Dus voor het toevoegen van content zal de opdrachtgever de developer wel altijd nog nodig hebben. Wat ook fijn is aan Strapi is dat ze een grote Community hebben en ondersteuning. Strapi heeft een groeiende gemeenschap van gebruikers en ontwikkelaars die beschikbaar zijn voor ondersteuning en het delen van best practices. Daarnaast vind ik persoonlijk dat Strapi er overzichterlijk uit ziet. 
