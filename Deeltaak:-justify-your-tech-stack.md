@@ -30,7 +30,17 @@ Ook kan er via Angular makkelijk componenten worden aangemaakt die op de gehele 
 
 ```ng generate component <component-name> ```
 
-Daarnaast is Angular ook geschikt voor kleine en grote toepassingen. Dit is voordelig voor PlantSwap omdat de opdrachtgever er over na zit te denken om PlantSwap uit te breiden naar andere OBA's.
+Daarnaast is Angular ook geschikt voor kleine en grote toepassingen. Dit is voordelig voor PlantSwap omdat de opdrachtgever er over na zit te denken om PlantSwap uit te breiden naar andere OBA's. 10 populaire websites die gebouwd zijn met Angular zijn:
+- G-mail
+- Forbes
+- Upwork
+- Paypal
+- Jetblue
+- Youtube
+- Standard bank
+- Wikiwand
+- sho.com
+- Sky for business
 
 ## Strapi:<br>
 Strapi is een open-source headless contentmanagementsysteem (CMS) waarmee ontwikkelaars flexibele API's kunnen bouwen en beheren voor websites en applicaties. Het stelt gebruikers in staat om content te creëren, te organiseren en te publiceren via een gemakkelijke interface en biedt veel aanpasbare mogelijkheden voor het beheren van digitale inhoud. Hierbij kan je denken aan teksten, afbeeldingen en andere gegevens.
@@ -44,4 +54,5 @@ Voor de opdrachtgever PlantSwap moet een CMS omgeving makkelijk aanpasbaar zijn.
 
 ## 4. Bronnen:
 - https://idas.nl/Technologie/Angular 
+- https://seclgroup.com/10-best-examples-of-websites-and-apps-built-with-angular/#10-popular-websites-made-with-angular
 
