@@ -16,7 +16,7 @@ Een van de redenen waarom ik voor Angular heb gekozen is omdat Angular maakt geb
 <img width="840" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/2fdd2355-e46d-4fe7-b4e0-e20607affcbf"><br>
 Bron: https://www.geeksforgeeks.org/what-is-aot-and-jit-compiler-in-angular/
 
-Ook beschikt Angular over Cross-browser Compatibiliteit. Dit houdt in dat Angular zorgt voor consistente prestaties voor verschillende webbrowsers. Dit minimaliseert de kans op compatibiliteitsproblemen en zorgt ervoor dat gebruikers de applicatie op een verschillende browsers kunnen gebruiken. De browser versies die Angular zijn:<br>
+Ook beschikt Angular over Cross-browser Compatibiliteit. Dit houdt in dat Angular zorgt voor consistente prestaties voor verschillende webbrowsers. Dit minimaliseert de kans op compatibiliteitsproblemen en zorgt ervoor dat gebruikers de applicatie op een verschillende browsers kunnen gebruiken. De browser versies die Angular support zijn:<br>
 
 <img width="835" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/9fddf610-6434-4df8-8b5b-ccf2a6f6abb3"><br>
 Bron: https://angular.io/guide/browser-support
