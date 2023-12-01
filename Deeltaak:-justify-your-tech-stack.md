@@ -24,7 +24,7 @@ Bron: https://angular.io/guide/browser-support
 ## 2. Developer experience
 
 ## Angular:<br>
-Angular is een populair front-end framework ontwikkeld door Google. Het is een open-source framework wat betekent dat de broncode voor iedereen vrij te gebruiken is. Angular wordt onder andere gebruikt om mobiele- en webapplicaties te ontwikkelen. Een van de redenen waarom ik voor Angular heb gekozen is omdat zij een grote gemeenschap hebben van ontwikkelaars. Hierdoor hebben ze een uitgebreide documentatie, tutorials. Hierdoor kan ik als ik vastloop veel vinden op het internet. 
+Angular is een populair front-end framework ontwikkeld door Google. Het is een open-source framework wat betekent dat de broncode voor iedereen vrij te gebruiken is. Angular wordt onder andere gebruikt om mobiele- en webapplicaties te ontwikkelen. Een van de redenen waarom ik voor Angular heb gekozen is omdat zij een grote gemeenschap hebben van ontwikkelaars. Hierdoor hebben ze een uitgebreide documentatie, tutorials. Hierdoor kan ik als ik vastloop veel vinden op het internet. Zo heeft Angular onder andere een [Discord](https://discord.com/invite/angular) server. En vele andere [communities](https://angular.io/resources?category=community) op verschillende platformen.
 
 Ook kan er via Angular makkelijk componenten worden aangemaakt die op de gehele website hergebruikt kunnen worden. Dit bespaart veel tijd en werk veel overzichtelijker. In de terminal moet je de volgende command uitvoeren om een component aan te maken:
 
