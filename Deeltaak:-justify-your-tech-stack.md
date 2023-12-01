@@ -43,5 +43,5 @@ Voor de opdrachtgever PlantSwap moet een CMS omgeving makkelijk aanpasbaar zijn.
 <img width="900" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/1992a64d-ec66-45fc-928c-b3160dc7b8d6">
 
 ## 4. Bronnen:
-Bron: https://idas.nl/Technologie/Angular 
+- https://idas.nl/Technologie/Angular 
 
