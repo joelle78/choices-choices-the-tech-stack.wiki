@@ -9,11 +9,16 @@ Framework: Angular.<br>
 Headless CMS: Strapi.
 
 ## 1. User experience
-De gebruikers van de website zijn: de opdrachtgever Mariska, medewerkers van Buurtcampus Oost en alle inwoners van Amsterdam Oost. De inwoners van Buurtcampus Oost zullen verschillen tussen jong volwassen en oud. Dit kunnen ook mensen zijn met een beperking. Daarom moet er ook genoeg rekening worden gehouden met toegankelijkheid. Het doel van PlantSwap is meer jongere bezoekers te trekken en inwoners van Buurtcampus Oost samen te laten komen. De meeste gebruikers zullen de website bezoeken via hun smartphone. Er moet rekening worden gehouden met het feit dat niet iedereen beschikt over de nieuwste apparaten waarmee de website wordt bezocht en is het belangrijk dat er altijd een internet verbinding is wanneer er naar de website wordt gezocht. 
+De gebruikers van de website zijn: de opdrachtgever Mariska, medewerkers van Buurtcampus Oost en alle inwoners van Amsterdam Oost. De inwoners van Buurtcampus Oost zullen verschillen tussen jong volwassen en oud. Dit kunnen ook mensen zijn met een beperking. Daarom moet er ook genoeg rekening worden gehouden met toegankelijkheid. Ook zijn er een bezoekers van PlantSwap die laagletterig zijn. Het doel van PlantSwap is meer jongere bezoekers te trekken en inwoners van Buurtcampus Oost samen te laten komen. De meeste gebruikers zullen de website bezoeken via hun smartphone. Er moet rekening worden gehouden met het feit dat niet iedereen beschikt over de nieuwste apparaten waarmee de website wordt bezocht en is het belangrijk dat er altijd een internet verbinding is wanneer er naar de website wordt gezocht. 
 
-Een van de redenen waarom ik voor Angular heb gekozen is omdat Angular maakt gebruik van een Ahead of Time (AoT) compilatieproces, wat betekent dat de code van een applicatie wordt gecompileerd voordat deze wordt uitgevoerd in de browser. Dit vermindert de laadtijden van een applicatie, verbetert de prestaties en zorgt voor een betere gebruikerservaring. 
+Een van de redenen waarom ik voor Angular heb gekozen is omdat Angular maakt gebruik van een Ahead of Time (AoT) compilatieproces, wat betekent dat de code van een applicatie wordt gecompileerd voordat deze wordt uitgevoerd in de browser. Dit vermindert de laadtijden van een applicatie, verbetert de prestaties en zorgt voor een betere gebruikerservaring. Er bestaan twee soorten compilers: de AoT en de JIT. De verschillen tussen beide zijn als volgt: 
+
+<img width="840" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/2fdd2355-e46d-4fe7-b4e0-e20607affcbf"><br>
+Bron: https://www.geeksforgeeks.org/what-is-aot-and-jit-compiler-in-angular/
 
 Ook beschikt Angular over Cross-browser Compatibiliteit. Dit houdt in dat Angular zorgt voor consistente prestaties voor verschillende webbrowsers. Dit minimaliseert de kans op compatibiliteitsproblemen en zorgt ervoor dat gebruikers de applicatie op een verschillende browsers kunnen gebruiken.
+
+Bron: https://idas.nl/Technologie/Angular 
 
 ## 2. Developer experience
 
