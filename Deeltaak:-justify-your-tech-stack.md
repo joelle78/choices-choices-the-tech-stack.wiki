@@ -78,7 +78,7 @@ Angular hanteert een aantal web standaarden en best practices:
   een krachtige tool die ontwikkelaars helpt bij het automatiseren van veelvoorkomende taken die verband houden met het ontwikkelen, bouwen en 
   implementeren van Angular-applicaties. Hieronder zijn er paar functies weergegeven die behoren tot Angular CLI 
 
-<img width="405" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/ac451642-4c5b-4636-884f-b20ffa6e8b71">
+<img width="405" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/ac451642-4c5b-4636-884f-b20ffa6e8b71"><br>
 
 Wat nadelig kan zijn van Angular en ik zelf ook een beetje ervaarde is dat Angular een steile leercurve heeft. Vooral voor nieuwe ontwikkelaars. Het framework introduceert veel concepten zoals modules, services, dependency injection en TypeScript. Om hier vertrouwd te raken met de verschillende concepten is het bouwen van kleine projecten en de documentatie en bronnen van de Angular-gemeenschap te volgen een goede oplossing.
 
