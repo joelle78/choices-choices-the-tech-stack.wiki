@@ -28,6 +28,8 @@ Ook beschikt Angular over Cross-browser Compatibiliteit. Dit houdt in dat Angula
 <img width="835" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/9fddf610-6434-4df8-8b5b-ccf2a6f6abb3"><br>
 Bron: https://angular.io/guide/browser-support
 
+Oorspronkelijk stond Angular bekend om mogelijke uitdagingen op het gebied van SEO (Search Engine Optimization) vanwege de manier waarop SPAs werken. Angular-applicaties laden echter vaak dynamische content in via JavaScript, wat kan resulteren in een vertraagde indexering of mogelijk het negeren van content door zoekmachines. Om dit probleem aan te pakken heeft het team van Angular verschillende functies en verbeteringen ingebracht. Bijvoorbeeld Angular Universal. Dit is een technologie waarmee ontwikkelaars server-side rendering (SSR) kunnen implementeren. Met SSR kunnen de HTML-pagina's op de server worden gegenereerd en naar de browser worden verzonden, waardoor zoekmachines gemakkelijker de inhoud kunnen indexeren.
+
 ## 2. Developer experience
 
 ## Angular:<br>
