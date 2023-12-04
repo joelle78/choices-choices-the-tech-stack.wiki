@@ -51,6 +51,36 @@ Daarnaast is Angular ook geschikt voor kleine en grote toepassingen. Dit is voor
 - sho.com
 - Sky for business
 
+Angular hanteert een aantal web standaarden en best practices:
+- HTML 5 en CSS3
+
+- Typescript:
+  TypeScript is een programmeertaal die is ontwikkeld door Microsoft. TypeScript voegt aan JavaScript extra functies toe, met name statische 
+  typering.
+
+- Webcomponents:
+  Webcomponenten zijn een set webplatform-API's waarmee ontwikkelaars herbruikbare en op zichzelf staande componenten kunnen maken die kunnen 
+  worden gebruikt in webapplicaties, ongeacht het JavaScript-framework dat wordt gebruikt.
+
+- HTTP/rest:
+   Angular-applicaties maken vaak gebruik van HTTP om gegevens op te halen van servers. Angular volgt de RESTful-architectuurprincipes bij het 
+   communiceren met serverbronnen.
+
+- A11y (Accessibility):
+   Angular streeft naar toegankelijkheid door het ondersteunen van ARIA (Accessible Rich Internet Applications) en het leveren van tools en 
+   richtlijnen om ervoor te zorgen dat Angular-applicaties bruikbaar zijn voor mensen met verschillende beperkingen.
+
+- ECMAScript:
+  Angular volgt de ECMAScript-standaard (de standaard waarop JavaScript is gebaseerd) en maakt gebruik van de nieuwste functies en syntaxis 
+  die beschikbaar zijn in de ECMAScript-specificaties.
+
+- Angular CLI:
+  een krachtige tool die ontwikkelaars helpt bij het automatiseren van veelvoorkomende taken die verband houden met het ontwikkelen, bouwen en 
+  implementeren van Angular-applicaties. Hieronder zijn er paar functies weergegeven die behoren tot Angular CLI 
+
+<img width="405" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/ac451642-4c5b-4636-884f-b20ffa6e8b71">
+
+
 ## Strapi:<br>
 Strapi is een open-source headless contentmanagementsysteem (CMS) waarmee ontwikkelaars flexibele API's kunnen bouwen en beheren voor websites en applicaties. Het stelt gebruikers in staat om content te creëren, te organiseren en te publiceren via een gemakkelijke interface en biedt veel aanpasbare mogelijkheden voor het beheren van digitale inhoud. Hierbij kan je denken aan teksten, afbeeldingen en andere gegevens.
 
