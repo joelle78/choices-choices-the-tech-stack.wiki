@@ -80,6 +80,7 @@ Angular hanteert een aantal web standaarden en best practices:
 
 <img width="405" alt="image" src="https://github.com/joelle78/choices-choices-the-tech-stack/assets/96306220/ac451642-4c5b-4636-884f-b20ffa6e8b71">
 
+Wat nadelig kan zijn van Angular en ik zelf ook een beetje ervaarde is dat Angular een steile leercurve heeft. Vooral voor nieuwe ontwikkelaars. Het framework introduceert veel concepten zoals modules, services, dependency injection en TypeScript. Om hier vertrouwd te raken met de verschillende concepten is het bouwen van kleine projecten en de documentatie en bronnen van de Angular-gemeenschap te volgen een goede oplossing.
 
 ## Strapi:<br>
 Strapi is een open-source headless contentmanagementsysteem (CMS) waarmee ontwikkelaars flexibele API's kunnen bouwen en beheren voor websites en applicaties. Het stelt gebruikers in staat om content te creëren, te organiseren en te publiceren via een gemakkelijke interface en biedt veel aanpasbare mogelijkheden voor het beheren van digitale inhoud. Hierbij kan je denken aan teksten, afbeeldingen en andere gegevens.
@@ -96,4 +97,6 @@ Voor de opdrachtgever PlantSwap moet een CMS omgeving makkelijk aanpasbaar zijn.
 ## 4. Bronnen:
 - https://idas.nl/Technologie/Angular 
 - https://seclgroup.com/10-best-examples-of-websites-and-apps-built-with-angular/#10-popular-websites-made-with-angular
+- https://docs.strapi.io/dev-docs/integrations/angular
+- https://angular.io/docs
 
